@@ -71,12 +71,12 @@ Haz clic en el siguiente botón:
 
 O:
 
-1. Abre el archivo `notebooks/connectatel_analysis.ipynb` en GitHub.
+1. Abre el archivo `S7_Version_NHOC_Project_ConnectaTel.ipynb` en GitHub.
 2. Haz clic en **Open in Colab**.
 
 ## 📘 Cómo reproducir el análisis
 
-1. Abre `notebooks/connectatel_analysis.ipynb` en Google Colab o en Jupyter.
+1. Abre `S7_Version_NHOC_Project_ConnectaTel.ipynb` en Google Colab o en Jupyter.
 2. Verifica que los archivos CSV estén disponibles. El notebook los carga desde `/datasets/`; si los usas desde la carpeta `data/` de este repositorio, ajusta las rutas de la celda de carga, por ejemplo:
    ```python
    plans = pd.read_csv('data/plans.csv')
